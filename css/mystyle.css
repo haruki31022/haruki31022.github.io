@@ -1,0 +1,163 @@
+@charset "utf-8";
+
+body{
+    line-height: 1.8;
+    font-family: "メイリオ","Hiragino Sans",sans-serif;
+    margin: 0;
+    background:linear-gradient(white,#eef7ff);
+}
+
+h1{
+    color: #ffffff;
+    background-color: #000080;
+    text-shadow: 2px 2px 4px black;
+    padding: 10px;
+
+    text-decoration: underline;
+}
+
+p{
+    font-size: 90%;
+}
+
+h2{
+    background-color: #dcdcdc;
+    padding: 5px;
+}
+
+footer{
+    text-align: center;
+}
+
+footer{
+    background-color: #c0c0c0;
+}
+
+footer{
+    padding: 10px;
+}
+
+.subhead{
+    background-color: #808000;
+}
+
+article h1{
+    background-color: gray;
+}
+
+article h2{
+    background-color: grey;
+}
+
+.navy{
+    color: #000080;
+}
+
+.red{
+    color: red;
+}
+
+ul{
+    list-style-type: square;
+}
+
+.dog-list{
+    list-style-image:url("../img/paw.png");
+}
+
+img {
+    border: 2px solid #ccc;
+    padding: 10px;
+    margin: 3px auto;
+    display: block;
+    border-radius: 15px;
+    box-shadow:5px 5px 10px rgba(0,0,0,0.4);
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav li{
+    margin: 0 10px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.logo{
+    width: 500px;
+    height: 250px;
+    max-height: 100%;
+}
+
+.main-img{
+    float: left;
+    width: 40%;
+    margin-right: 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+.clear{
+    clear: both;
+}
+
+@media screen and (max-width:768px){
+    nav ul{
+        display: block;
+        text-align: center;
+    }
+
+    .main-img{
+        float: none;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .logo{
+        width: 100%;
+        height: auto;
+    }
+}
+
+.breadcrumb li{
+    display: inline;
+}
+
+nav ul li{
+    display: inline;
+    margin-right: 15px; 
+}
+
+a{
+    text-decoration: none;
+}
+
+a:link{
+    color: blue;
+}
+
+a:visited{
+    color: purple;
+}
+
+a:hover{
+    color: red;
+}
+
+a:active{
+    color: orange;
+}
+
+.back{
+    display: block;
+    margin-top: 10px;
+    font-size: 90%;
+}
